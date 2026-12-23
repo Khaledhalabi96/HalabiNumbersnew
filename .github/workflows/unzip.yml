@@ -10,6 +10,7 @@ jobs:
       - run: |
           unzip -o HalabiNumbersnew.zip
           rm HalabiNumbersnew.zip
+          rm -f .github/workflows/build.yml
           git config user.name "Khaledhalabi96"
           git config user.email "actions@github.com"
           git add -A
