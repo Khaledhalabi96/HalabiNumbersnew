@@ -8,8 +8,8 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - run: |
-          unzip -o HalabiNumbersnew.zip
-          rm HalabiNumbersnew.zip
+          unzip -o "HalabiNumbersnew (1).zip"
+          rm "HalabiNumbersnew (1).zip"
           rm -f .github/workflows/build.yml
           git config user.name "Khaledhalabi96"
           git config user.email "actions@github.com"
